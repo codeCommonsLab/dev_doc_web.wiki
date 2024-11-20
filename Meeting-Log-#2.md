@@ -1,4 +1,3 @@
-# Meeting Log #2
 Date: 2024.11.20(wed)
 
 ## 주제
